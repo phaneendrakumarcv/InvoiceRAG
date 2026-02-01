@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-core
+python-dotenv
+requests
+langchain-ollama
+docling
+langchain-openai
+chromadb
+gradio

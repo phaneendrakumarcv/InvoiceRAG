@@ -1,0 +1,20 @@
+[project]
+name = "invoicerag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.4.1",
+    "docling>=2.71.0",
+    "gradio>=6.5.1",
+    "langchain>=1.2.7",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.7",
+    "langchain-ollama>=1.0.1",
+    "langchain-openai>=1.1.7",
+    "llama-cloud-services>=0.6.91",
+    "python-dotenv>=1.2.1",
+    "rank-bm25>=0.2.2",
+    "requests>=2.32.5",
+]
